@@ -1,0 +1,10 @@
+const String appName = "VYUVAN Microfinance";
+const String welcomeMessage = "Welcome";
+const String loginMessage = "Please login to continue";
+const String login = "Login";
+const String signUp = "SignUp";
+const String nextText = "Next";
+const String forgotPassword = "Forgot Password?";
+const String continueText = "Continue";
+const String haveAccount = "Already have an account?";
+const String noAccount = "Don’t have an account?";
